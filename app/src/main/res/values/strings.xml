@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">Chinese Checker Multiplayer Game</string>
+    <string name="app_title">Chinese Checker</string>
+    <string name="app_subtitle">MULTIPLAYER</string>
+
+    <string name="play_offline">Play Offline</string>
+    <string name="play_offline_sub">Against the computer or pass &amp; play</string>
+    <string name="play_online">Play Online</string>
+    <string name="play_online_sub">Host or join friends on Wi-Fi / hotspot</string>
+    <string name="continue_game">Continue Saved Game</string>
+    <string name="how_to_play">How to Play</string>
+    <string name="settings">Settings</string>
+    <string name="back">Back</string>
+    <string name="guide">Guide</string>
+    <string name="undo">Undo</string>
+    <string name="hint">Hint</string>
+
+    <!-- Guide: each section is simple HTML -->
+    <string name="g_objective_t">1. Objective</string>
+    <string name="g_objective"><![CDATA[Be the first player to move <b>all 10 of your marbles</b> from your home point of the star into the point <b>directly opposite</b>. Your target point is tinted lightly in your colour on the board.]]></string>
+
+    <string name="g_board_t">2. The Board</string>
+    <string name="g_board"><![CDATA[The board is a six-pointed star with <b>121 holes</b>: a central hexagon of 61 holes and six triangular points of 10 holes each.<br/><br/>Each player starts with 10 marbles filling one point. The board always turns so that <b>your home is at the bottom</b> when you are the only person on this device.]]></string>
+
+    <string name="g_players_t">3. Number of Players</string>
+    <string name="g_players"><![CDATA[&#8226; <b>2 players</b> – opposite points (top and bottom).<br/>&#8226; <b>3 players</b> – every other point, so each player moves into an empty point.<br/>&#8226; <b>4 players</b> – two pairs of opposite points.<br/>&#8226; <b>6 players</b> – every point is used.<br/><br/>Turns go <b>clockwise</b>, starting with the player at the bottom.]]></string>
+
+    <string name="g_turn_t">4. Taking a Turn</string>
+    <string name="g_turn"><![CDATA[On your turn you move <b>one marble</b>, in exactly one of two ways:<br/><br/><b>Step</b> – move into any one of the six neighbouring holes, if it is empty.<br/><br/><b>Hop</b> – jump over a single neighbouring marble (of <i>any</i> colour, including your own) in a straight line, landing in the empty hole directly behind it.<br/><br/><b>Chain hops</b> – after a hop you may keep hopping in any direction, as long as every hop is legal. Your move ends wherever you choose to stop.<br/><br/>You may <b>not</b> step and hop in the same turn, and you may not jump over empty holes or over two marbles at once. Marbles are <b>never captured</b>; hopped marbles stay where they are. Passing is not allowed unless you have no legal move at all.]]></string>
+
+    <string name="g_win_t">5. Winning &amp; Placings</string>
+    <string name="g_win"><![CDATA[You finish the moment all 10 of your marbles are inside your target point.<br/><br/>The first player to finish wins. With 3 or more players the game continues so the others can play for <b>2nd, 3rd…</b> place; finished players are skipped. When only one player is left, or when every human player on this device has finished, the final placings are shown.]]></string>
+
+    <string name="g_rules_t">6. Optional Rules (Settings)</string>
+    <string name="g_rules"><![CDATA[<b>Anti-blocking rule</b> (on by default) – sometimes an opponent leaves a marble in your target forever to stop you finishing. With this rule, if every hole of your target is filled and <b>at least one</b> of the marbles there is yours, you have finished.<br/><br/><b>No parking</b> (off by default) – marbles may hop <i>through</i> the points that are neither their home nor their target, but may not <b>end</b> a move there.]]></string>
+
+    <string name="g_controls_t">7. Controls</string>
+    <string name="g_controls"><![CDATA[&#8226; <b>Tap</b> one of your marbles to select it. Every hole it can reach glows.<br/>&#8226; <b>Tap a glowing hole</b> to move there. The game picks the hop route for you and animates it.<br/>&#8226; Tap the marble again (or empty space) to cancel.<br/>&#8226; <b>Hint</b> (bulb) highlights a good move in gold.<br/>&#8226; <b>Undo</b> takes back your last move (offline games only).<br/>&#8226; <b>?</b> opens this guide at any time without losing your game.<br/>&#8226; The dashed line shows the last move that was played.]]></string>
+
+    <string name="g_modes_t">8. Game Modes</string>
+    <string name="g_modes"><![CDATA[<b>Offline</b> – choose 2, 3, 4 or 6 players and set each seat to <b>Human</b> or <b>Computer</b> (Easy, Medium or Hard). Several humans share one device and pass it around (pass &amp; play). Offline games are saved automatically and can be continued from the main menu.<br/><br/><b>Online</b> – play with friends on different phones connected to the <b>same Wi-Fi network or the same mobile hotspot</b>:<br/>1. One player taps <b>Host Game</b> and picks <b>2, 3, 4 or 6</b> players. For example, pick 2 for just you and one friend.<br/>2. The others tap <b>Join Game</b>. Hosted games appear automatically; if not, type the IP address shown on the host\'s screen. If more friends join than there are seats, the room grows by itself.<br/>3. The host taps <b>Start</b>. Seats with no friend in them are played by the computer, so 2 friends can also play a 4-player game against 2 computers.<br/>If a player disconnects, the computer takes over their marbles so the game can go on.]]></string>
+
+    <string name="g_trouble_t">9. Online Troubleshooting</string>
+    <string name="g_trouble"><![CDATA[&#8226; All phones must be on the same network. Guest or office Wi-Fi often blocks devices from seeing each other – a phone hotspot always works.<br/>&#8226; Allow the <b>Nearby devices / local network</b> permission when asked.<br/>&#8226; If the game is not listed, enter the host\'s IP address manually (shown in the host lobby).<br/>&#8226; Keep the app open on the host phone during the game.]]></string>
+
+    <string name="g_tips_t">10. Strategy Tips</string>
+    <string name="g_tips"><![CDATA[&#8226; Build <b>ladders</b>: line up marbles with gaps so you can make long chain hops.<br/>&#8226; Hop over your opponents\' marbles too – they make great stepping stones.<br/>&#8226; Don\'t leave <b>stragglers</b> behind in your home; the last marble is often the slowest.<br/>&#8226; Move toward the <b>centre line</b> of the board – edges offer fewer hops.<br/>&#8226; Fill the <b>tip</b> of your target first so later marbles have space.]]></string>
+</resources>

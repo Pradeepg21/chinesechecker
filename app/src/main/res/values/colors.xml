@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_top">#FF0A0F1F</color>
+    <color name="bg_mid">#FF141C38</color>
+    <color name="bg_bottom">#FF1F2B52</color>
+    <color name="gold">#FFE8C170</color>
+    <color name="gold_light">#FFFFE3A3</color>
+    <color name="gold_dark">#FFB38532</color>
+    <color name="on_gold">#FF2A1A05</color>
+    <color name="surface">#E6182140</color>
+    <color name="surface_light">#FF243058</color>
+    <color name="stroke">#40E8C170</color>
+    <color name="text_primary">#FFF6F1E4</color>
+    <color name="text_secondary">#FFAAB3CC</color>
+    <color name="danger">#FFE57373</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

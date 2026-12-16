@@ -1,0 +1,79 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Chinesechecker" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/gold</item>
+        <item name="colorOnPrimary">@color/on_gold</item>
+        <item name="colorPrimaryContainer">@color/surface_light</item>
+        <item name="colorOnPrimaryContainer">@color/gold_light</item>
+        <item name="colorSecondary">@color/gold_light</item>
+        <item name="colorSurface">@color/bg_mid</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceContainerHigh">@color/surface_light</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorControlNormal">@color/text_primary</item>
+        <item name="android:windowBackground">@drawable/bg_app</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.CC.Dialog</item>
+    </style>
+
+    <style name="ThemeOverlay.CC.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorPrimary">@color/gold</item>
+        <item name="colorSurface">@color/bg_mid</item>
+        <item name="colorSurfaceContainerHigh">@color/surface_light</item>
+    </style>
+
+    <style name="CC.Button.Primary" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/gold</item>
+        <item name="android:textColor">@color/on_gold</item>
+        <item name="iconTint">@color/on_gold</item>
+        <item name="cornerRadius">18dp</item>
+        <item name="android:minHeight">58dp</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.03</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="CC.Button.Secondary" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/surface_light</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="iconTint">@color/gold</item>
+        <item name="strokeColor">@color/stroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cornerRadius">18dp</item>
+        <item name="android:minHeight">58dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="CC.IconButton" parent="Widget.Material3.Button.IconButton.Filled.Tonal">
+        <item name="backgroundTint">@color/surface_light</item>
+        <item name="iconTint">@color/gold</item>
+    </style>
+
+    <style name="CC.Title" parent="">
+        <item name="android:textColor">@color/gold</item>
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">22sp</item>
+    </style>
+
+    <style name="CC.Section" parent="">
+        <item name="android:textColor">@color/gold_light</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <!-- Content column: full width on phones, capped on tablets (see values-sw600dp). -->
+    <style name="CC.Content" parent="">
+        <item name="android:layout_width">match_parent</item>
+    </style>
+
+    <style name="CC.Card" parent="">
+        <item name="android:background">@drawable/bg_card</item>
+        <item name="android:padding">16dp</item>
+    </style>
+</resources>
