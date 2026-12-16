@@ -1,6 +1,6 @@
 # Google Play store listing — Chinese Checker Multiplayer Game
 
-Package: `com.satya.chinesechecker` · Version 1.0 (versionCode 1)
+Package: `com.satya.chinesechecker` · Version 1.0.1 (versionCode 2)
 
 ## App name (max 30)
 Chinese Checker Multiplayer Game   ← 32 characters, too long for Play's 30-character limit. Use one of:
@@ -62,7 +62,7 @@ Plain, uncaptioned captures are in screenshots/*/raw/ if you prefer those.
 To rebuild the captioned versions: `python store/src/frames.py` (needs Microsoft Edge and Pillow).
 
 ## Release bundle
-- release/chinese-checker-multiplayer-1.0.aab (signed with the upload key, R8-minified)
+- release/chinese-checker-multiplayer-1.0.1-vc2.aab (signed with the upload key, R8-minified)
 - Rebuild: `./gradlew bundleRelease` → app/build/outputs/bundle/release/app-release.aab
 - Next upload: raise `versionCode` (and `versionName`) in app/build.gradle.kts first.
 - **Back up `keystore/upload-keystore.jks` and `keystore.properties` somewhere safe** (for example a password manager or cloud drive). Without them you cannot publish updates; Play support can reset a lost upload key, but that takes days.
@@ -98,7 +98,7 @@ Choose **13–15, 16–17 and 18+**. If you include under-13s, the app falls und
 ## Closed testing checklist
 1. Play Console → Create app → name, default language, **Game**, **Free**.
 2. Testing → Closed testing → Create track → add a tester email list (or a Google Group).
-3. Upload `store/release/chinese-checker-multiplayer-1.0.aab` (or a fresh `app/build/outputs/bundle/release/app-release.aab`). Opt in to **Play App Signing** (the default).
+3. Upload `store/release/chinese-checker-multiplayer-1.0.1-vc2.aab` (or a fresh `app/build/outputs/bundle/release/app-release.aab`). Opt in to **Play App Signing** (the default).
 4. Release notes: "First test release: offline vs computer, pass & play, Wi-Fi multiplayer, illustrated guide."
 5. Complete: Store listing, App content (privacy policy URL above, ads = No, advertising ID = No, data safety, content rating, target audience, government apps = No, financial features = No, health = No).
 6. Send for review. Then share the opt-in link with testers.
